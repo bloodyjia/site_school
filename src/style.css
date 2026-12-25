@@ -1,0 +1,157 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #f3f4f6;
+    color: #1f2637;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background-color: #ffffff;
+    border-bottom: 1px solid #e5e7eb;
+    padding: 22px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo-img {
+    height: 28px;
+}
+
+.logo-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #111827;
+}
+
+.nav-link {
+    color: #6b7280;
+    text-decoration: none;
+    margin-left: 24px;
+    font-size: 14px;
+}
+
+.nav-link:hover {
+    color: #111827;
+}
+
+.container {
+    width: 100%;
+    max-width: 760px;
+    margin: 35px auto;
+    background-color: #ffffff;
+    padding: 35px 40px;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+}
+
+.title {
+    font-size: 26px;
+    font-weight: 600;
+    color: #111827;
+    margin-bottom: 14px;
+}
+
+.subtitle {
+    font-size: 18px;
+    font-weight: 600;
+    color: #374151;
+    margin: 28px 0 12px;
+}
+
+.text {
+    color: #4b5563;
+    margin-bottom: 14px;
+    font-size: 15px;
+}
+
+.info-list {
+    list-style: none;
+    color: #4b5563;
+    font-size: 15px;
+}
+
+.info-list li {
+    padding: 10px 12px;
+    background-color: #f9fafb;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.courses-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.table-head {
+    text-align: left;
+    padding: 12px;
+    background-color: #e5e7eb;
+    color: #1f2937;
+    font-weight: 600;
+}
+
+.table-cell {
+    padding: 12px;
+    border-bottom: 1px solid #e5e7eb;
+    color: #4b5563;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 380px;
+    margin-top: 14px;
+}
+
+.form-input, .form-textarea {
+    padding: 10px 12px;
+    background-color: #f9fafb;
+    border: 1px solid #d1d5db;
+    border-radius: 5px;
+    font-size: 14px;
+    font-family: inherit;
+    outline: none;
+}
+
+
+.form-button {
+    padding: 11px;
+    background-color: #4c525d;
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 500;
+    border: none;
+    border-radius: 5px;
+}
+
+.form-button:hover {
+    background-color: #404c5a;
+}
+
+.footer {
+    margin-top: auto;
+    background-color: #ffffff;
+    border-top: 1px solid #e5e7eb;
+    text-align: center;
+    padding: 20px;
+    color: #6b7280;
+    font-size: 13px;
+}
